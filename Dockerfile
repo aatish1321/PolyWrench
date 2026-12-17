@@ -3,6 +3,7 @@ FROM node:24-alpine AS build
 
 WORKDIR /app
 COPY package.json package-lock.json ./
+COPY packages/ ./packages/
 RUN npm ci
 COPY . .
 # prerender needs chrome; nginx falls back to index.html instead

@@ -38,6 +38,8 @@ Google Sans upright and italic variable fonts are converted without changing gly
 
 The font loads from packaged local files; no runtime font service is used.
 
-## Build-time minimatch compatibility
+## Build-time compatibility
 
-Older Ember helpers require minimatch's callable CommonJS export. The first-party adapter in `packages/minimatch-compat/` re-exports the official patched engine's function; it contains no custom matching implementation. Its source and packaged tarball are included in this repository under AGPL-3.0-or-later. The override pins the tarball to a commit, and npm's lockfile verifies its integrity. The underlying minimatch engine retains its upstream license in `NPM-LICENSES.txt`.
+Older Ember helpers require a callable minimatch export. Older rimraf and Electron ASAR releases use the callback form of glob. The local AGPL-3.0-or-later adapters in `packages/minimatch-compat/` and `packages/glob-compat/` expose those interfaces using the upstream matching engines pinned in the lockfile.
+
+The local `packages/node-gyp-tar/` adapter lets node-gyp 12 pass a download stream to tar 8 through Node’s pipeline API.

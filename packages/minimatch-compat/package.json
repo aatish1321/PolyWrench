@@ -5,6 +5,6 @@
   "main": "index.cjs",
   "license": "AGPL-3.0-or-later",
   "dependencies": {
-    "minimatch-core": "npm:minimatch@11.0.4"
+    "minimatch-core": "npm:minimatch@11.0.13"
   }
 }

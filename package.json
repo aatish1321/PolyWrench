@@ -180,15 +180,21 @@
 		"edition": "octane"
 	},
 	"dependencies": {
-		"tar": "^7.5.22",
+		"tar": "8.1.9",
 		"fflate": "^0.8.3"
 	},
 	"overrides": {
 		"tmp": "0.2.7",
-		"minimatch@<6": "https://raw.githubusercontent.com/aatish1321/PolyWrench/9d1ea84330a3d203f3fb09d36db35cf442fda8de/packages/polywrench-minimatch-compat-1.0.0.tgz",
-		"minimatch@>=6": "11.0.4",
-		"glob@>=9.0.0 <14.0.2": "14.0.2",
-		"fflate@>=0.7.0 <0.7.5": "0.7.5"
+		"minimatch@<6": "file:packages/minimatch-compat",
+		"minimatch@>=6": "11.0.13",
+		"fflate@>=0.7.0 <0.7.5": "0.7.5",
+		"glob@<9": "file:packages/glob-compat",
+		"glob@>=9": "15.0.5",
+		"css-what": "8.1.0",
+		"tar": "$tar",
+		"node-gyp": {
+			"tar@<8": "file:packages/node-gyp-tar"
+		}
 	},
 	"main": "desktop/main.cjs",
 	"build": {

@@ -1,0 +1,10 @@
+{
+  "name": "@polywrench/node-gyp-tar",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.cjs",
+  "license": "AGPL-3.0-or-later",
+  "dependencies": {
+    "tar": "8.1.9"
+  }
+}

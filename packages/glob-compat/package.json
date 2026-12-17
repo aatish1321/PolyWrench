@@ -1,0 +1,10 @@
+{
+  "name": "@polywrench/glob-compat",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.cjs",
+  "license": "AGPL-3.0-or-later",
+  "dependencies": {
+    "glob": "15.0.5"
+  }
+}

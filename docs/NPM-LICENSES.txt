@@ -4483,9 +4483,9 @@ SOFTWARE.
 
 
 ========================================================================
-@electron/universal/node_modules/brace-expansion@5.0.12
+@electron/universal/node_modules/brace-expansion@5.0.13
 License: MIT
-Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz
+Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.13.tgz
 
 LICENSE
 MIT License
@@ -4537,9 +4537,9 @@ OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHE
 
 
 ========================================================================
-@electron/universal/node_modules/minimatch@11.0.4
+@electron/universal/node_modules/minimatch@11.0.13
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.4.tgz
+Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.13.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -4743,9 +4743,9 @@ SOFTWARE.
 
 
 ========================================================================
-@ember-tooling/blueprint-model/node_modules/brace-expansion@5.0.12
+@ember-tooling/blueprint-model/node_modules/brace-expansion@5.0.13
 License: MIT
-Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz
+Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.13.tgz
 
 LICENSE
 MIT License
@@ -4814,9 +4814,9 @@ OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHE
 
 
 ========================================================================
-@ember-tooling/blueprint-model/node_modules/minimatch@11.0.4
+@ember-tooling/blueprint-model/node_modules/minimatch@11.0.13
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.4.tgz
+Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.13.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -5104,9 +5104,9 @@ SOFTWARE.
 
 
 ========================================================================
-@ember/app-blueprint/node_modules/brace-expansion@5.0.12
+@ember/app-blueprint/node_modules/brace-expansion@5.0.13
 License: MIT
-Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz
+Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.13.tgz
 
 LICENSE
 MIT License
@@ -5135,9 +5135,9 @@ SOFTWARE.
 
 
 ========================================================================
-@ember/app-blueprint/node_modules/minimatch@11.0.4
+@ember/app-blueprint/node_modules/minimatch@11.0.13
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.4.tgz
+Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.13.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -9741,9 +9741,9 @@ IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
 ========================================================================
-@isaacs/nonrecursive-glob-match@1.0.3
+@isaacs/nonrecursive-glob-match@1.1.0
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.0.3.tgz
+Source: https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -13989,9 +13989,9 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/typescript-estree/node_modules/brace-expansion@5.0.12
+@typescript-eslint/typescript-estree/node_modules/brace-expansion@5.0.13
 License: MIT
-Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz
+Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.13.tgz
 
 LICENSE
 MIT License
@@ -14020,9 +14020,9 @@ SOFTWARE.
 
 
 ========================================================================
-@typescript-eslint/typescript-estree/node_modules/minimatch@11.0.4
+@typescript-eslint/typescript-estree/node_modules/minimatch@11.0.13
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.4.tgz
+Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.13.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -15450,9 +15450,9 @@ SOFTWARE.
 
 
 ========================================================================
-app-builder-lib/node_modules/brace-expansion@5.0.12
+app-builder-lib/node_modules/brace-expansion@5.0.13
 License: MIT
-Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz
+Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.13.tgz
 
 LICENSE
 MIT License
@@ -15669,9 +15669,9 @@ IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
 
 ========================================================================
-app-builder-lib/node_modules/minimatch@11.0.4
+app-builder-lib/node_modules/minimatch@11.0.13
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.4.tgz
+Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.13.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -24066,9 +24066,9 @@ THE SOFTWARE.
 
 
 ========================================================================
-css-what@7.0.0
+css-what@8.1.0
 License: BSD-2-Clause
-Source: https://registry.npmjs.org/css-what/-/css-what-7.0.0.tgz
+Source: https://registry.npmjs.org/css-what/-/css-what-8.1.0.tgz
 
 LICENSE
 Copyright (c) Felix Böhm
@@ -26786,9 +26786,9 @@ SOFTWARE.
 
 
 ========================================================================
-ember-cli/node_modules/brace-expansion@5.0.12
+ember-cli/node_modules/brace-expansion@5.0.13
 License: MIT
-Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz
+Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.13.tgz
 
 LICENSE
 MIT License
@@ -26891,9 +26891,9 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 
 ========================================================================
-ember-cli/node_modules/minimatch@11.0.4
+ember-cli/node_modules/minimatch@11.0.13
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.4.tgz
+Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.13.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -32317,9 +32317,9 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-glob@14.0.2
+glob@15.0.5
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/glob/-/glob-14.0.2.tgz
+Source: https://registry.npmjs.org/glob/-/glob-15.0.5.tgz
 
 LICENSE.md
 All packages under `src/` are licensed according to the terms in
@@ -32442,9 +32442,9 @@ SOFTWARE.
 
 
 ========================================================================
-glob/node_modules/brace-expansion@5.0.12
+glob/node_modules/brace-expansion@5.0.13
 License: MIT
-Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz
+Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.13.tgz
 
 LICENSE
 MIT License
@@ -32473,9 +32473,9 @@ SOFTWARE.
 
 
 ========================================================================
-glob/node_modules/minimatch@11.0.4
+glob/node_modules/minimatch@11.0.13
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.4.tgz
+Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.13.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -40192,7 +40192,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 ========================================================================
 @polywrench/minimatch-compat@1.0.0
 License: AGPL-3.0-or-later
-Source: https://raw.githubusercontent.com/aatish1321/PolyWrench/9d1ea84330a3d203f3fb09d36db35cf442fda8de/packages/polywrench-minimatch-compat-1.0.0.tgz
+Source: packages/minimatch-compat/
 
 LICENSE
                     GNU AFFERO GENERAL PUBLIC LICENSE
@@ -40859,9 +40859,9 @@ For more information on this, and how to apply and follow the GNU AGPL, see
 
 
 ========================================================================
-minimatch@11.0.4
+minimatch@11.0.13
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.4.tgz
+Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.13.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -40953,9 +40953,9 @@ SOFTWARE.
 
 
 ========================================================================
-minimatch-core/node_modules/brace-expansion@5.0.12
+minimatch-core/node_modules/brace-expansion@5.0.13
 License: MIT
-Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz
+Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.13.tgz
 
 LICENSE
 MIT License
@@ -44032,9 +44032,9 @@ THE SOFTWARE.
 
 
 ========================================================================
-path-scurry@3.0.0
+path-scurry@4.1.2
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/path-scurry/-/path-scurry-3.0.0.tgz
+Source: https://registry.npmjs.org/path-scurry/-/path-scurry-4.1.2.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -60077,9 +60077,9 @@ THE SOFTWARE.
 
 
 ========================================================================
-tar@7.5.22
+tar@8.1.9
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/tar/-/tar-7.5.22.tgz
+Source: https://registry.npmjs.org/tar/-/tar-8.1.9.tgz
 
 LICENSE.md
 # Blue Oak Model License
@@ -60672,9 +60672,9 @@ SOFTWARE.
 
 
 ========================================================================
-testem/node_modules/brace-expansion@5.0.12
+testem/node_modules/brace-expansion@5.0.13
 License: MIT
-Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz
+Source: https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.13.tgz
 
 LICENSE
 MIT License
@@ -60732,9 +60732,9 @@ THE SOFTWARE.
 
 
 ========================================================================
-testem/node_modules/minimatch@11.0.4
+testem/node_modules/minimatch@11.0.13
 License: BlueOak-1.0.0
-Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.4.tgz
+Source: https://registry.npmjs.org/minimatch/-/minimatch-11.0.13.tgz
 
 LICENSE.md
 # Blue Oak Model License
