@@ -47,12 +47,13 @@ test('patched minimatch preserves legacy and modern build APIs', () => {
 	const fromFunnel = createRequire(fromEmber.resolve('broccoli-funnel'));
 	const legacy = fromFunnel('minimatch');
 	const modern = fromEmber('minimatch');
+	const expected = require('../../package.json').overrides['minimatch@>=6'];
 	const fromAdapter = createRequire(fromFunnel.resolve('minimatch'));
 	assert.equal(
 		fromAdapter('minimatch-core/package.json').version,
-		'11.0.4',
+		expected,
 	);
-	assert.equal(fromEmber('minimatch/package.json').version, '11.0.4');
+	assert.equal(fromEmber('minimatch/package.json').version, expected);
 	assert.equal(typeof legacy, 'function');
 	for (const match of [legacy, modern.minimatch]) {
 		assert.equal(match('app/file.ts', '**/*.{js,ts}'), true);
